@@ -10,13 +10,14 @@ The following is the development roadmap of EcoSIM.
 
 1. Implement the cmake system (done)
 
-1. Implement capability to write files required by regression tests. And create reference files for regression tests. (In progress)
+1. Implement capability to write files required by regression tests. And create reference files for regression tests. (Done)
 
-1. Introduce python scripts to do regression tests ()
+1. Introduce python scripts to do regression tests (Done)
 
 1. Modify Makefile to integrate regression tests into the compile, build and test workflow. (done)
 
 
-Task 2: 
+Task 2: Modularize Ecosys modules
+
 
 Task 3:
