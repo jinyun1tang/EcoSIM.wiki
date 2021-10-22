@@ -17,7 +17,7 @@ The following is the development roadmap of EcoSIM.
 1. Modify Makefile to integrate regression tests into the compile, build and test workflow. (done)
 
 
-Task 2: Modularize Ecosys modules
+**Task 2**: Modularize Ecosys modules
 
 
 Task 3:
