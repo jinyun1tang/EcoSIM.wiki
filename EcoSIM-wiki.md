@@ -17,6 +17,7 @@ The following is the development roadmap of EcoSIM.
 1. Modify Makefile to integrate regression tests into the compile, build and test workflow. (done)
 
 1. Create ecosys.setup and ecosys.build scripts to automatically configure different platforms. (To be done)
+
 Q: should xml file be used?
 
 **Task 2**: Modularize Ecosys modules
