@@ -2,7 +2,7 @@
 
 The following is the development roadmap of EcoSIM.
 
-**Task 1**: Create the development environment: Integrate ecosys with CMake system, and establish regression tests to ensure reproduction. (Done)
+**Task 1**: Create the development environment: Integrate ecosys with CMake system, and establish regression tests to ensure reproduction. (Almost done)
 
 1. Establish example cases (done)
 
@@ -16,6 +16,8 @@ The following is the development roadmap of EcoSIM.
 
 1. Modify Makefile to integrate regression tests into the compile, build and test workflow. (done)
 
+1. Create ecosys.setup and ecosys.build scripts to automatically configure different platforms. (To be done)
+Q: should xml file be used?
 
 **Task 2**: Modularize Ecosys modules
 
