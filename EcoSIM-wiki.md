@@ -18,9 +18,17 @@ The following is the development roadmap of EcoSIM.
 
 1. Create ecosys.setup and ecosys.build scripts to automatically configure different platforms. (To be done)
 
+1. Create more standard tests.
+
 Q: should xml file be used?
 
-**Task 2**: Modularize Ecosys modules
+**Task 2**: Modularize Ecosys modules (in progress)
+
+1. Modularize each files 
+
+1. Integrate netcdf for input files.
+
+1. Separate parameter files for different submodules.
 
 
 Task 3:
