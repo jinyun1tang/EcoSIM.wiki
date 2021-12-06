@@ -28,6 +28,7 @@ Q: should xml file be used?
 
 The old subroutines are in the following format
 e.g. exsub.f
+
       subroutine exsub
       use xx_mod, only : var
       implicit none
@@ -48,6 +49,7 @@ C     ex_block_3
 
 In the modularized form, it becomes
 file: exsubMod.f
+
       module exsubMod
       use xx_mod, only : var
       implicit none
