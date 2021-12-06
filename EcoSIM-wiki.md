@@ -38,9 +38,12 @@ e.g. exsub.f
       real(r8) :: real_v1, real_arr(10)
 
 C execution part
+
 C     ex_block1
+
       int_v1=20.
       real_v1=real(int_v1)*10._r8
+
 C     ex_block2
 
 C     ex_block_3
