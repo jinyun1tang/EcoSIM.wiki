@@ -26,6 +26,8 @@ Q: should xml file be used?
 
 1. Modularize each files 
 
+Check instructions at https://gist.github.com/jinyun1tang/ee7a229ab75db4d5ade449745b6a9066
+
 1. Integrate netcdf for input files.
 
 1. Separate parameter files for different submodules.
