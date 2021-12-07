@@ -25,7 +25,8 @@ Q: should xml file be used?
 **Task 2**: Modularize Ecosys modules (in progress)
 
 1. Modularize each files 
-
+Step 1: implicit none is implemented for all files.
+Step 2: Turn big subroutine files into module based files
 Check instructions at https://gist.github.com/jinyun1tang/ee7a229ab75db4d5ade449745b6a9066
 
 1. Integrate netcdf for input files.
