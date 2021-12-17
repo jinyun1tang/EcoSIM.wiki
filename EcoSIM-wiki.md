@@ -29,6 +29,28 @@ Step 1: implicit none is implemented for all files.
 Step 2: Turn big subroutine files into module based files
 Check instructions at https://gist.github.com/jinyun1tang/ee7a229ab75db4d5ade449745b6a9066
 
+Only modularize the codes that are too long.
+
+DayMod.f
+ErosionMod.f
+ExecMod.f
+ExtractMod.f
+GrosubMod.f (jyt)
+HfuncMod.f
+Hour1Mod.f
+NitroMod.f  (jyt)
+RedistMod.f
+SoluteMod.f (Jyt)
+StarteMod.f 
+StartqMod.f
+StartsMod.f (jyt)
+StomateMod.f
+TrnsfrMod.f
+TrnsfrsMod.f
+UptakeMod.f
+VisualMod.f
+WatsubMod.f
+WthrMod.f
 1. Integrate netcdf for input files.
 
 1. Separate parameter files for different submodules.
