@@ -63,7 +63,7 @@ TrnsfrMod.f
 
 TrnsfrsMod.f
 
-UptakeMod.f
+UptakeMod.f (Jyt)
 
 VisualMod.f
 
