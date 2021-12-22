@@ -31,17 +31,17 @@ Check instructions at https://gist.github.com/jinyun1tang/ee7a229ab75db4d5ade449
 
 Only modularize the codes that are too long.
 
-DayMod.f
+DayMod.f (asg)
 
 ErosionMod.f
 
 ExecMod.f
 
-ExtractMod.f
+ExtractMod.f (asg)
 
 GrosubMod.f (jyt)
 
-HfuncMod.f
+HfuncMod.f (asg)
 
 Hour1Mod.f
 
@@ -53,7 +53,7 @@ SoluteMod.f (Jyt)
 
 StarteMod.f 
 
-StartqMod.f
+StartqMod.f (asg)
 
 StartsMod.f (jyt)
 
