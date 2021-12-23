@@ -33,7 +33,7 @@ Only modularize the codes that are too long.
 
 DayMod.f (asg)
 
-ErosionMod.f
+ErosionMod.f (asg)
 
 ExecMod.f
 
