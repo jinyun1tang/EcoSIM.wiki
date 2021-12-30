@@ -45,17 +45,17 @@ HfuncMod.f (asg)
 
 Hour1Mod.f
 
-NitroMod.f  (jyt)
+NitroMod.f  (jyt, DONE)
 
 RedistMod.f
 
-SoluteMod.f (Jyt)
+SoluteMod.f (Jyt, DONE)
 
 StarteMod.f 
 
 StartqMod.f (asg)
 
-StartsMod.f (jyt)
+StartsMod.f (jyt, DONE)
 
 StomateMod.f
 
@@ -63,7 +63,7 @@ TrnsfrMod.f
 
 TrnsfrsMod.f
 
-UptakeMod.f (Jyt)
+UptakeMod.f (Jyt, DONE)
 
 VisualMod.f
 
