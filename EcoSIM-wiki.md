@@ -43,7 +43,7 @@ GrosubMod.f (jyt, done)
 
 HfuncMod.f (asg)
 
-Hour1Mod.f
+Hour1Mod.f (jyt)
 
 NitroMod.f  (jyt, DONE)
 
