@@ -31,9 +31,9 @@ Check instructions at https://gist.github.com/jinyun1tang/ee7a229ab75db4d5ade449
 
 Only modularize the codes that are too long.
 
-DayMod.f (asg)
+DayMod.f (asg, done)
 
-ErosionMod.f (asg)
+ErosionMod.f (asg, done)
 
 ExecMod.f
 
