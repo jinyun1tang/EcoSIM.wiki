@@ -59,7 +59,7 @@ StartsMod.f (jyt, DONE)
 
 StomateMod.f
 
-TrnsfrMod.f
+TrnsfrMod.f (asg)
 
 TrnsfrsMod.f
 
