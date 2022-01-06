@@ -47,7 +47,7 @@ Hour1Mod.f (jyt, Done)
 
 NitroMod.f  (jyt, DONE)
 
-RedistMod.f (jyt)
+RedistMod.f (jyt, Done)
 
 SoluteMod.f (Jyt, DONE)
 
