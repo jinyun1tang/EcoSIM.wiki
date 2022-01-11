@@ -51,7 +51,7 @@ RedistMod.f (jyt, Done)
 
 SoluteMod.f (Jyt, DONE)
 
-StarteMod.f (asg)
+StarteMod.f (asg, done)
 
 StartqMod.f (asg, done)
 
