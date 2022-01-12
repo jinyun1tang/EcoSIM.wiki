@@ -57,7 +57,7 @@ StartqMod.f (asg, done)
 
 StartsMod.f (jyt, DONE)
 
-StomateMod.f
+StomateMod.f (jyt)
 
 TrnsfrMod.f (asg)
 
@@ -67,7 +67,7 @@ UptakeMod.f (Jyt, DONE)
 
 VisualMod.f
 
-WatsubMod.f (jyt)
+WatsubMod.f (jyt, Done)
 
 WthrMod.f
 
