@@ -57,7 +57,7 @@ StartqMod.f (asg, done)
 
 StartsMod.f (jyt, DONE)
 
-StomateMod.f (jyt)
+StomateMod.f (jyt, done)
 
 TrnsfrMod.f (asg)
 
