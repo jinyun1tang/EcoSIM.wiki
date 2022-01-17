@@ -61,7 +61,7 @@ StomateMod.f (jyt, done)
 
 TrnsfrMod.f (asg)
 
-TrnsfrsMod.f (jyt)
+TrnsfrsMod.f (jyt, done)
 
 UptakeMod.f (Jyt, DONE)
 
