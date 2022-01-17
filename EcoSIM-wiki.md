@@ -69,7 +69,7 @@ VisualMod.f
 
 WatsubMod.f (jyt, Done)
 
-WthrMod.f
+WthrMod.f (jyt)
 
 1. Integrate netcdf for input files.
 
