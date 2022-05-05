@@ -22,7 +22,7 @@ The following is the development roadmap of EcoSIM.
 
 Q: should xml file be used?
 
-**Task 2**: Modularize Ecosys modules (in progress)
+**Task 2**: Modularize Ecosys modules (Done)
 
 1. Modularize each files 
 Step 1: implicit none is implemented for all files.
@@ -76,4 +76,10 @@ WthrMod.f (jyt, done)
 1. Separate parameter files for different submodules.
 
 
-Task 3:
+Task 3: Create APIs to call plant and microbial bgc
+
+1. create apis to call plant bgc (done)
+
+1. separate the last microbial complex (in progress)
+
+1. create apis to call microbial bgc (in progress)
