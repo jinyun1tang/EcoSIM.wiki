@@ -80,6 +80,13 @@ WthrMod.f (jyt, done)
 
 1. create apis to call plant bgc (done)
 
-1. separate the last microbial complex (in progress)
+1. separate the last microbial complex (done)
 
-1. create apis to call microbial bgc (in progress)
+1. create apis to call microbial bgc (done)
+
+**Task 4**: Create standalone bgc drivers
+
+1. Create driver for standalone microbial bgc (in progress)
+
+1. Create driver for standalone plant bgc (in progress)
+
