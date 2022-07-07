@@ -71,9 +71,9 @@ WatsubMod.f (jyt, Done)
 
 WthrMod.f (jyt, done)
 
-1. Integrate netcdf for input files.
+1. Integrate netcdf for input files. (partially done)
 
-1. Separate parameter files for different submodules.
+1. Separate parameter files for different submodules. (partially done)
 
 
 **Task 3**: Create APIs to call plant and microbial bgc
